@@ -13,7 +13,7 @@
 ## 安装
 
 ```bash
-hermes plugins install LycoRepo/hermes-plugin-bailian-cn-split
+hermes plugins install Phenix704/hermes-plugin-bailian-cn-split
 ```
 
 或者手动：把本仓库的 `plugin.yaml` + `__init__.py` 放进
